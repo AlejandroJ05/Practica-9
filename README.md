@@ -1,8 +1,7 @@
 # SpringUMA — Medical Records System
 
-![Java CI](https://github.com/Felisuco092/GitHubActions--IT--Practica/actions/workflows/main.yml/badge.svg)
-![Branches](https://img.shields.io/badge/branches-80%25-brightgreen)
-![Jacoco](https://img.shields.io/badge/coverage-85%25-brightgreen)
+![CI/CD Pipeline](https://github.com/Felisuco092/GitHubActions--IT--Practica/actions/workflows/ci.yml/badge.svg)
+![Jacoco Coverage](https://img.shields.io/badge/coverage-85%25-brightgreen)
 
 SpringUMA is a robust Spring Boot REST API designed to manage medical records, including doctors, patients, diagnostic images, and AI-generated reports. This project serves as a comprehensive example of CI/CD integration, automated testing, and clean code practices.
 
